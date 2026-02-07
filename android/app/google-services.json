@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "750027392116",
+    "project_id": "tobako-2c063",
+    "storage_bucket": "tobako-2c063.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:750027392116:android:d1cf00ae9bddaef29ebd21",
+        "android_client_info": {
+          "package_name": "com.example.daun_detector"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBgJ05zHyuhTBCD_lgBNdnXvctzy92hDjk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

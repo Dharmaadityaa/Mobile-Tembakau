@@ -1,0 +1,42 @@
+name: daun_detector
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:  # ✅ TAMBAHKAN INI UNTUK FORMAT TANGGAL INDONESIA
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  lucide_icons: ^0.257.0
+  image_picker: ^1.1.2
+  dart_openai: ^5.1.0
+  http: ^1.2.2
+  camera: ^0.10.5+9
+  image: ^4.1.0
+  
+  # ✅ GANTI INI - versi 0.10.4 error!
+  tflite_flutter: ^0.11.0  # Versi terbaru yang kompatibel
+
+  firebase_core: ^2.24.2
+  cloud_firestore: ^4.13.6
+  intl: ^0.19.0
+  
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/instruksi1.png
+    - assets/instruksi2.png
+    - assets/model/tobacco_model.tflite
+    - assets/model/labels.txt

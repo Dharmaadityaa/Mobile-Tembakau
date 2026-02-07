@@ -1,0 +1,57 @@
+plugins {
+    id "com.android.application"
+    id "kotlin-android"
+    // The Flutter Gradle Plugin must be applied after the Android and Kotlin Gradle plugins.
+    id "dev.flutter.flutter-gradle-plugin"
+}
+
+android {
+    namespace = "com.example.daun_detector"
+    compileSdk = 36  // ✅ Update ke 35
+    ndkVersion = flutter.ndkVersion
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_1_8
+        targetCompatibility = JavaVersion.VERSION_1_8
+    }
+
+    kotlinOptions {
+        jvmTarget = '1.8'
+    }
+
+    defaultConfig {
+        applicationId = "com.example.daun_detector"
+        minSdk = 21
+        targetSdk = 36  // ✅ Update ke 35
+        versionCode = flutter.versionCode
+        versionName = flutter.versionName
+        multiDexEnabled = true
+    }
+
+    buildTypes {
+    release {
+        signingConfig = signingConfigs.debug
+        minifyEnabled = false  // Ubah dari true ke false
+        shrinkResources = false  // Ubah dari true ke false
+        // proguardFiles bisa dikomentari dulu
+        // proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+    }
+}
+}
+
+flutter {
+    source = "../.."
+}
+
+dependencies {
+    // Firebase dependencies
+    implementation platform('com.google.firebase:firebase-bom:32.7.0')
+    implementation 'com.google.firebase:firebase-analytics'
+    implementation 'com.google.firebase:firebase-firestore'
+    
+    // MultiDex support
+    implementation 'androidx.multidex:multidex:2.0.1'
+}
+
+// ✅ PENTING: Ini harus di paling bawah file
+apply plugin: 'com.google.gms.google-services'
